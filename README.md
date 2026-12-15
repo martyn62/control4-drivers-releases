@@ -29,7 +29,7 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 | Heatmiser Neo / CoolMaster Thermostat (SI) | 6 | [heatmiser_neo_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/heatmiser_neo_thermostat_si.c4z) |
 | Heatmiser NeoHub Gateway (SI) | 6 | [heatmiser_neohub_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/heatmiser_neohub_gateway_si.c4z) |
 | IP Camera (SI) | 13 | [ip_camera_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/ip_camera_si.c4z) |
-| MyHome Gateway (SI) | 2 | [myhome_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_gateway_si.c4z) |
+| MyHome Gateway (SI) | 3 | [myhome_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_gateway_si.c4z) |
 | MyHome Thermostat (SI) | 1 | [myhome_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_thermostat_si.c4z) |
 | Roon Core (SI) | 5 | [Roon-SI-drivers.zip](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/Roon-SI-drivers.zip) |
 | Roon Zone (SI) | 5 | [Roon-SI-drivers.zip](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/Roon-SI-drivers.zip) |
