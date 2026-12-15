@@ -9,7 +9,7 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 - Or one driver at a time from the table below. Links always point at the latest release.
 - Older versions: [all releases](https://github.com/martyn62/control4-drivers-releases/releases)
 
-## Latest versions (14/12/2026)
+## Latest versions (15/12/2026)
 
 | Driver | Version | Download |
 |---|---|---|
@@ -20,14 +20,17 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 | Akuvox X910 (SI) | 4 | [akuvox_x910_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/akuvox_x910_si.c4z) |
 | Akuvox X912 (SI) | 8 | [akuvox_x912_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/akuvox_x912_si.c4z) |
 | Apple TV (SI) | 2 | [apple_tv_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/apple_tv_si.c4z) |
-| BACnet Gateway (SI) | 12 | [bacnet_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bacnet_gateway_si.c4z) |
+| BACnet Gateway (SI) | 13 | [bacnet_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bacnet_gateway_si.c4z) |
 | BACnet Points (SI) | 7 | [bacnet_points_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bacnet_points_si.c4z) |
+| BACnet Status Display (SI) | 1 | [bacnet_status_display_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bacnet_status_display_si.c4z) |
 | BACnet Switch (SI) | 8 | [bacnet_switch_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bacnet_switch_si.c4z) |
 | BACnet Thermostat (SI) | 14 | [bacnet_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bacnet_thermostat_si.c4z) |
 | CoolMaster Gateway (SI) | 7 | [coolmaster_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/coolmaster_gateway_si.c4z) |
 | Heatmiser Neo / CoolMaster Thermostat (SI) | 6 | [heatmiser_neo_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/heatmiser_neo_thermostat_si.c4z) |
 | Heatmiser NeoHub Gateway (SI) | 6 | [heatmiser_neohub_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/heatmiser_neohub_gateway_si.c4z) |
 | IP Camera (SI) | 13 | [ip_camera_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/ip_camera_si.c4z) |
+| MyHome Gateway (SI) | 1 | [myhome_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_gateway_si.c4z) |
+| MyHome Thermostat (SI) | 1 | [myhome_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_thermostat_si.c4z) |
 | Roon Core (SI) | 5 | [Roon-SI-drivers.zip](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/Roon-SI-drivers.zip) |
 | Roon Zone (SI) | 5 | [Roon-SI-drivers.zip](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/Roon-SI-drivers.zip) |
 | Site Monitor (SI) | 22 | [bms_monitor.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bms_monitor.c4z) |
