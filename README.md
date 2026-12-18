@@ -9,7 +9,7 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 - Or one driver at a time from the table below. Links always point at the latest release.
 - Older versions: [all releases](https://github.com/martyn62/control4-drivers-releases/releases)
 
-## Latest versions (16/12/2026)
+## Latest versions (18/12/2026)
 
 | Driver | Version | Download |
 |---|---|---|
@@ -31,9 +31,9 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 | IP Camera (SI) | 13 | [ip_camera_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/ip_camera_si.c4z) |
 | MyHome Gateway (SI) | 11 | [myhome_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_gateway_si.c4z) |
 | MyHome Thermostat (SI) | 11 | [myhome_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_thermostat_si.c4z) |
-| Orisec CPxx Panel (SI) | 2 | [orisec_cpxx_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/orisec_cpxx_si.c4z) |
-| Roon Core (SI) | 6 | [Roon-SI-drivers.zip](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/Roon-SI-drivers.zip) |
-| Roon Zone (SI) | 6 | [Roon-SI-drivers.zip](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/Roon-SI-drivers.zip) |
+| Orisec CPxx Panel (SI) | 3 | [orisec_cpxx_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/orisec_cpxx_si.c4z) |
+| Roon Core (SI) | 7 | [Roon-SI-drivers.zip](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/Roon-SI-drivers.zip) |
+| Roon Zone (SI) | 7 | [Roon-SI-drivers.zip](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/Roon-SI-drivers.zip) |
 | Site Monitor (SI) | 23 | [bms_monitor.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bms_monitor.c4z) |
 | Sky Q (SI) | 5 | [sky_q_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/sky_q_si.c4z) |
 | Sky Stream (SI) | 4 | [sky_stream_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/sky_stream_si.c4z) |
