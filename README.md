@@ -9,7 +9,7 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 - Or one driver at a time from the table below. Links always point at the latest release.
 - Older versions: [all releases](https://github.com/martyn62/control4-drivers-releases/releases)
 
-## Latest versions (19/12/2026)
+## Latest versions (20/12/2026)
 
 | Driver | Version | Download |
 |---|---|---|
@@ -27,14 +27,15 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 | BACnet Thermostat (SI) | 14 | [bacnet_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bacnet_thermostat_si.c4z) |
 | CoolMaster Gateway (SI) | 8 | [coolmaster_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/coolmaster_gateway_si.c4z) |
 | Heatmiser Neo / CoolMaster Thermostat (SI) | 6 | [heatmiser_neo_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/heatmiser_neo_thermostat_si.c4z) |
-| Heatmiser NeoHub Gateway (SI) | 7 | [heatmiser_neohub_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/heatmiser_neohub_gateway_si.c4z) |
+| Heatmiser NeoHub Gateway (SI) | 8 | [heatmiser_neohub_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/heatmiser_neohub_gateway_si.c4z) |
 | IP Camera (SI) | 13 | [ip_camera_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/ip_camera_si.c4z) |
 | Linn DS/DSM (OpenHome) (SI) | 41 | [linn_ds.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/linn_ds.c4z) |
 | MyHome Gateway (SI) | 11 | [myhome_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_gateway_si.c4z) |
 | MyHome Thermostat (SI) | 11 | [myhome_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_thermostat_si.c4z) |
 | Orisec CPxx Panel (SI) | 5 | [orisec_cpxx_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/orisec_cpxx_si.c4z) |
-| Roon Core (SI) | 7 | [Roon-SI-drivers.zip](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/Roon-SI-drivers.zip) |
-| Roon Zone (SI) | 7 | [Roon-SI-drivers.zip](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/Roon-SI-drivers.zip) |
+| Relay Status (SI) | 2 | [relay_status_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/relay_status_si.c4z) |
+| Roon Core (SI) | 9 | [Roon-SI-drivers.zip](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/Roon-SI-drivers.zip) |
+| Roon Zone (SI) | 9 | [Roon-SI-drivers.zip](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/Roon-SI-drivers.zip) |
 | Site Monitor (SI) | 23 | [bms_monitor.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bms_monitor.c4z) |
 | Sky Q (SI) | 5 | [sky_q_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/sky_q_si.c4z) |
 | Sky Stream (SI) | 4 | [sky_stream_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/sky_stream_si.c4z) |
