@@ -9,7 +9,7 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 - Or one driver at a time from the table below. Links always point at the latest release.
 - Older versions: [all releases](https://github.com/martyn62/control4-drivers-releases/releases)
 
-## Latest versions (22/12/2026)
+## Latest versions (25/12/2026)
 
 | Driver | Version | Download |
 |---|---|---|
@@ -27,19 +27,29 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 | BACnet Thermostat (SI) | 14 | [bacnet_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bacnet_thermostat_si.c4z) |
 | Camera Events (SI) | 2 BETA | [camera_events_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/camera_events_si.c4z) |
 | CoolMaster Gateway (SI) | 9 BETA | [coolmaster_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/coolmaster_gateway_si.c4z) |
+| Device Watchdog (SI) | 1 BETA | [device_watchdog_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/device_watchdog_si.c4z) |
+| Energy Dashboard (SI) | 1 BETA | [energy_dashboard_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/energy_dashboard_si.c4z) |
 | Heatmiser Neo / CoolMaster Thermostat (SI) | 7 BETA | [heatmiser_neo_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/heatmiser_neo_thermostat_si.c4z) |
 | Heatmiser NeoHub Gateway (SI) | 10 BETA | [heatmiser_neohub_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/heatmiser_neohub_gateway_si.c4z) |
 | Heatmiser neoStat WiFi (SI) | 6 BETA | [heatmiser_neostat_wifi_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/heatmiser_neostat_wifi_si.c4z) |
 | IP Camera (SI) | 17 BETA | [ip_camera_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/ip_camera_si.c4z) |
 | Linn DS/DSM (OpenHome) (SI) | 41 | [linn_ds.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/linn_ds.c4z) |
+| Modbus Points (SI) | 1 BETA | [modbus_points_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/modbus_points_si.c4z) |
+| Modbus Switch (SI) | 1 BETA | [modbus_switch_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/modbus_switch_si.c4z) |
+| Modbus TCP Gateway (SI) | 1 BETA | [modbus_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/modbus_gateway_si.c4z) |
+| Modbus Thermostat (SI) | 1 BETA | [modbus_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/modbus_thermostat_si.c4z) |
 | MyHome Gateway (SI) | 12 | [myhome_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_gateway_si.c4z) |
 | MyHome Keypad (SI) | 1 | [myhome_keypad_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_keypad_si.c4z) |
 | MyHome Thermostat (SI) | 11 | [myhome_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_thermostat_si.c4z) |
+| Octopus Energy (SI) | 1 BETA | [octopus_energy_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/octopus_energy_si.c4z) |
 | Orisec CPxx Panel (SI) | 6 | [orisec_cpxx_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/orisec_cpxx_si.c4z) |
 | Relay Status (SI) | 6 BETA | [relay_status_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/relay_status_si.c4z) |
 | Roon Core (SI) | 9 | [Roon-SI-drivers.zip](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/Roon-SI-drivers.zip) |
 | Roon Zone (SI) | 9 | [Roon-SI-drivers.zip](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/Roon-SI-drivers.zip) |
-| Scheduler (SI) | 3 BETA | [scheduler_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/scheduler_si.c4z) |
+| Ruckus WiFi (SI) | 1 BETA | [ruckus_wifi_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/ruckus_wifi_si.c4z) |
+| Scheduler (SI) | 4 BETA | [scheduler_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/scheduler_si.c4z) |
+| Shelly Device (SI) | 1 BETA | [shelly_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/shelly_si.c4z) |
+| Shelly Switch (SI) | 1 BETA | [shelly_switch_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/shelly_switch_si.c4z) |
 | Site Monitor (SI) | 23 | [bms_monitor.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bms_monitor.c4z) |
 | Sky Q (SI) | 6 BETA | [sky_q_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/sky_q_si.c4z) |
 | Sky Stream (SI) | 5 BETA | [sky_stream_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/sky_stream_si.c4z) |
