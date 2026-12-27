@@ -9,7 +9,7 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 - Or one driver at a time from the table below. Links always point at the latest release.
 - Older versions: [all releases](https://github.com/martyn62/control4-drivers-releases/releases)
 
-## Latest versions (25/12/2026)
+## Latest versions (27/12/2026)
 
 | Driver | Version | Download |
 |---|---|---|
@@ -25,6 +25,7 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 | BACnet Status Display (SI) | 1 | [bacnet_status_display_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bacnet_status_display_si.c4z) |
 | BACnet Switch (SI) | 8 | [bacnet_switch_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bacnet_switch_si.c4z) |
 | BACnet Thermostat (SI) | 14 | [bacnet_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bacnet_thermostat_si.c4z) |
+| Bluesound Player (SI) | 1 BETA | [bluesound_player_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bluesound_player_si.c4z) |
 | Camera Events (SI) | 2 BETA | [camera_events_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/camera_events_si.c4z) |
 | CoolMaster Gateway (SI) | 9 BETA | [coolmaster_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/coolmaster_gateway_si.c4z) |
 | Device Watchdog (SI) | 1 BETA | [device_watchdog_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/device_watchdog_si.c4z) |
@@ -40,7 +41,7 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 | Modbus Thermostat (SI) | 1 BETA | [modbus_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/modbus_thermostat_si.c4z) |
 | MyHome Gateway (SI) | 12 | [myhome_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_gateway_si.c4z) |
 | MyHome Keypad (SI) | 1 | [myhome_keypad_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_keypad_si.c4z) |
-| MyHome Thermostat (SI) | 11 | [myhome_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_thermostat_si.c4z) |
+| MyHome Thermostat (SI) | 12 | [myhome_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_thermostat_si.c4z) |
 | Octopus Energy (SI) | 1 BETA | [octopus_energy_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/octopus_energy_si.c4z) |
 | Orisec CPxx Panel (SI) | 6 | [orisec_cpxx_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/orisec_cpxx_si.c4z) |
 | Relay Status (SI) | 6 BETA | [relay_status_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/relay_status_si.c4z) |
