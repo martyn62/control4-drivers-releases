@@ -35,7 +35,7 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 | Heatmiser NeoHub Gateway (SI) | 10 BETA | [heatmiser_neohub_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/heatmiser_neohub_gateway_si.c4z) |
 | Heatmiser neoStat WiFi (SI) | 6 BETA | [heatmiser_neostat_wifi_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/heatmiser_neostat_wifi_si.c4z) |
 | IP Camera (SI) | 17 BETA | [ip_camera_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/ip_camera_si.c4z) |
-| Linn DS/DSM (OpenHome) (SI) | 42 | [linn_ds.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/linn_ds.c4z) |
+| Linn DS/DSM (OpenHome) (SI) | 43 BETA | [linn_ds.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/linn_ds.c4z) |
 | Modbus Points (SI) | 1 BETA | [modbus_points_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/modbus_points_si.c4z) |
 | Modbus Switch (SI) | 1 BETA | [modbus_switch_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/modbus_switch_si.c4z) |
 | Modbus TCP Gateway (SI) | 1 BETA | [modbus_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/modbus_gateway_si.c4z) |
