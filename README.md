@@ -39,6 +39,8 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 | Modbus Switch (SI) | 1 BETA | [modbus_switch_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/modbus_switch_si.c4z) |
 | Modbus TCP Gateway (SI) | 1 BETA | [modbus_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/modbus_gateway_si.c4z) |
 | Modbus Thermostat (SI) | 1 BETA | [modbus_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/modbus_thermostat_si.c4z) |
+| Music Search for Spotify (SI) | 2 BETA | [music_search_spotify_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/music_search_spotify_si.c4z) |
+| Music Search Room (SI) | 2 BETA | [music_search_room_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/music_search_room_si.c4z) |
 | MyHome Gateway (SI) | 12 | [myhome_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_gateway_si.c4z) |
 | MyHome Keypad (SI) | 1 | [myhome_keypad_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_keypad_si.c4z) |
 | MyHome Thermostat (SI) | 12 | [myhome_thermostat_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/myhome_thermostat_si.c4z) |
