@@ -13,12 +13,12 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 
 | Driver | Version | Download |
 |---|---|---|
-| Akuvox A02 (SI) | 6 BETA | [akuvox_a02_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/akuvox_a02_si.c4z) |
+| Akuvox A02 (SI) | 7 BETA | [akuvox_a02_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/akuvox_a02_si.c4z) |
 | Akuvox Doorbell Snapshot (SI) | 25 BETA | [akuvox_snapshot.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/akuvox_snapshot.c4z) |
-| Akuvox E12W (SI) | 6 BETA | [akuvox_e12w_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/akuvox_e12w_si.c4z) |
-| Akuvox R20K (SI) | 15 BETA | [akuvox_r20k_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/akuvox_r20k_si.c4z) |
-| Akuvox X910 (SI) | 6 BETA | [akuvox_x910_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/akuvox_x910_si.c4z) |
-| Akuvox X912 (SI) | 10 BETA | [akuvox_x912_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/akuvox_x912_si.c4z) |
+| Akuvox E12W (SI) | 7 BETA | [akuvox_e12w_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/akuvox_e12w_si.c4z) |
+| Akuvox R20K (SI) | 16 BETA | [akuvox_r20k_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/akuvox_r20k_si.c4z) |
+| Akuvox X910 (SI) | 7 BETA | [akuvox_x910_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/akuvox_x910_si.c4z) |
+| Akuvox X912 (SI) | 11 BETA | [akuvox_x912_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/akuvox_x912_si.c4z) |
 | Apple TV (SI) | 4 BETA | [apple_tv_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/apple_tv_si.c4z) |
 | Away Mode (SI) | 2 BETA | [away_mode_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/away_mode_si.c4z) |
 | BACnet Gateway (SI) | 14 | [bacnet_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/bacnet_gateway_si.c4z) |
