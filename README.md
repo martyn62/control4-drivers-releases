@@ -9,7 +9,7 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 - Or one driver at a time from the table below. Links always point at the latest release.
 - Older versions: [all releases](https://github.com/martyn62/control4-drivers-releases/releases)
 
-## Latest versions (27/12/2026)
+## Latest versions (28/12/2026)
 
 | Driver | Version | Download |
 |---|---|---|
@@ -58,6 +58,7 @@ This repository only holds the built `.c4z` drivers; it is updated automatically
 | Sky Q (SI) | 7 BETA | [sky_q_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/sky_q_si.c4z) |
 | Sky Stream (SI) | 6 BETA | [sky_stream_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/sky_stream_si.c4z) |
 | Sony BRAVIA TV (SI) | 7 BETA | [sony_bravia_tv_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/sony_bravia_tv_si.c4z) |
+| Texecom Premier Elite Panel (SI) | 2 BETA | [texecom_premier_elite_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/texecom_premier_elite_si.c4z) |
 | Vantage Dimmer (SI) | 2 BETA | [vantage_dimmer_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/vantage_dimmer_si.c4z) |
 | Vantage Gateway (SI) | 2 BETA | [vantage_gateway_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/vantage_gateway_si.c4z) |
 | Vantage Switch (SI) | 2 BETA | [vantage_switch_si.c4z](https://github.com/martyn62/control4-drivers-releases/releases/latest/download/vantage_switch_si.c4z) |
